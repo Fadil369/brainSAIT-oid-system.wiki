@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 🌐 **BrainSAIT LTD برينسايت**
+### 🌐 **BrainSAIT LTD برينسايت 🧠**
 
 Empowering innovation through advanced technology and intelligent automation.
 
